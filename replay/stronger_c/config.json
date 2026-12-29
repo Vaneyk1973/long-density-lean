@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Frankl.Literature.LongAudit.tableC_five_over_thirty_six",
+    "Frankl.Literature.LongAudit.weighted_tableC",
+    "Frankl.Literature.LongAudit.tableC_aggregation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

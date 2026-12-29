@@ -59,6 +59,21 @@ def verify():
     for path in checks + comparisons:
         verify_report(path)
 
+    analytical = ROOT / 'replay/analytical'
+    cfg = read(analytical / 'config.json')
+    require(cfg == read(REPORTS / 'config.json'), 'analytical configuration')
+    require(cfg['solution_module'] == 'LiteratureChecked' and cfg['theorem_names'] == [
+        'Frankl.Literature.V3.discharge_' + suffix
+        for suffix in ('seven', 'main', 'margin', 'padding')
+    ], 'analytical targets')
+    row_c = ROOT / 'replay/stronger_c'
+    for f in ('check.json', 'comparison.json'):
+        verify_report(row_c / f)
+    require(read(row_c / 'config.json')['theorem_names'] == [
+        'Frankl.Literature.LongAudit.' + name for name in
+        ('tableC_five_over_thirty_six', 'weighted_tableC', 'tableC_aggregation')
+    ], 'sharper row C targets')
+
     final = CERT / 'checks' / 'final'
     for tag, names in [('six_exact', ['LongCertificateAudit.checked']),
                        ('long_results', ['Frankl.Literature.longMain', 'Frankl.Literature.longMargin',
@@ -89,6 +104,15 @@ def verify():
     for path in proofs.rglob('*.lean'):
         require(path.stem not in modules, f'Duplicate module {path.stem}')
         modules[path.stem] = path
+    alternative = set((proofs / 'Analytical').rglob('*.lean'))
+    require(len(alternative) == 177, 'analytical sources')
+    require(modules['LiteratureChecked'] in alternative, 'analytical entry point')
+    for f in alternative:
+        for line in f.read_text().splitlines():
+            if line.startswith('import '):
+                mod = line.split()[1]
+                require(mod in modules or mod.split('.')[0] in ('Init', 'Lean', 'Mathlib'),
+                        f'Missing dependency in {f.name}: {mod}')
     compiled = read(ROOT / 'replay/compiled-sources.json')
     require(len(compiled)==966, 'compiled count')
     for name,value in compiled.items():
@@ -96,6 +120,8 @@ def verify():
     for tag in ['dp_exact','six_exact','long_results']:
         for f in ['Challenge.lean','Solution.lean','config.json']:
             require(digest(ROOT/'replay'/tag/f)==digest(final/tag/f),tag)
+    present = {p.stem for p in (proofs / 'Generated').glob('Block*.lean')}
+    require(not present or present == {b['module'] for b in inv['batches']}, 'partial block set')
     ids = []
     for batch in inv['batches']:
         folder = CERT / 'checks' / 'tables' / batch['module']
@@ -109,6 +135,8 @@ def verify():
     require(Counter(ids) == Counter(v['key'] for v in inv['leaves']), 'leaf inventory')
     require(Counter(v['row'] for v in inv['leaves']) == source['groups'], 'range counts')
     require(Counter(k[0] for k in ids) == summary['matrix_checks']['per_table'], 'table counts')
+    print('Analytical sources and four-target configuration passed.')
+    print('Sharper row C passed: three targets, six checkers and statement comparison.')
     print('Archived reports passed: 619 proof checks, 8 statement comparisons, 99 groups, 512 blocks, 2573 leaves.')
 
 

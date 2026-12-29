@@ -19,7 +19,7 @@ then some point belongs to strictly more than half the members of~$\F$, unless~$
 For the weighted version, let~$V$ be positive on~$\F$, with~$V(A)\le V(B)$ whenever~$A\subseteq B$ and~$V(I)=1$. If~$\sum_{A\in\F}V(A)\ge (3/50)2^n$, some point carries more than half the total weight, except for a partition family with constant weights.
 
 \section{Two proofs of the numerical bounds}
-\noindent\textit{Analytical route.}\enspace We verified results 1--8 using analytical bounds for parts of A and B, bit sums for D and a uniform bound for G. On 27 December 2026 the comparator matched four declarations to their specifications.
+\noindent\textit{Alternative estimates.}\enspace We proved all six bounds using cut inequalities, digit sums and finite cases. The \href{https://github.com/Vaneyk1973/long-density-lean/blob/v1.1.0/paper/AlternativeBounds.pdf}{companion note} compares the proofs and derives the sharper weighted bound $5/36$ for C. The global theorem keeps its original threshold.
 \smallhead{Long's computation.} Lean checks the integer computations, lifts their bounds to the real inequalities and combines 58 ranges into six coverage statements. The proof then applies their conjunction to the main theorem, the quantitative margin and the padding bound.
 \par\smallskip
 \begin{center}\small

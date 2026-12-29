@@ -1,0 +1,288 @@
+\input{style}
+\linespread{1.12}
+\setlength{\parskip}{3pt}
+\hypersetup{pdftitle={Two routes to Long's six section bounds}}
+\title{Two routes to Long's six section bounds}
+\author{\authorname}
+\date{29 December 2026}
+\newcommand{\boundcap}{\operatorname{Cap}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Score}{S_E}
+\newcommand{\src}[2]{\href{https://github.com/Vaneyk1973/long-density-lean/blob/v1.1.0/#1}{\texttt{#2}}}
+\begin{document}
+\begin{abstract}
+Long's proof at cube density $3/50$ uses six bounds on the scores of sections. We compare a Lean replay of his rational certificate with an alternative proof of the same bounds. For row C, three cuts suffice to give $5/36$ in place of $139/1000$. We give the scalar argument and compute the effect of this substitution on the sum of the sections.
+\end{abstract}
+\maketitle
+
+\section{The common problem}
+Let $\mathcal F$ be a finite union-closed family of finite sets with nonempty
+union $I$. Long~\cite{long} proves that if
+$50|\mathcal F\cup\{\varnothing\}|\ge 3\cdot2^{|I|}$, some point lies in at
+least half the members of $\mathcal F$. We study the numerical step in
+Lemma~7 of that proof. Both routes use Long's reduction to sections,
+his cut inequality and the same final argument.
+
+In the intersection-closed family $\D=\{I\setminus X:X\in\mathcal F\}$,
+fix a prefix $P$ of chosen points. For $i\notin P$ take the section
+$E=\{X\subseteq R:P\cup X\in\D\}$ on $R=I\setminus(P\cup\{i\})$.
+Choose $i$ to minimize the density $u=|{\downarrow}E|/2^{|R|}$ of the
+downward closure, requiring $u<1/3$. Let $v$ be the next such minimum
+after appending $i$, when another point remains. Put $d=|R|$. For
+positive weights $W\le1$ on $E$ decreasing weakly under inclusion, set
+\[
+ \Score(a)=2^{-d}\sum_{X\in E}W(X)(2|X|-d+a).
+\]
+The table assumes Long's complete order. It lists the extra conditions
+on $u,v$ and the required upper bounds on $\Score(a)$.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccrrr@{}}
+\toprule
+Row & $a$ & Extra conditions & Target & Ranges & Leaves & Replay ceiling\\
+\midrule
+A & $4/3$ & --- & $67/2000$ & 16 & 671 & 0.033499024\\
+B & $1/3$ & --- & $1/100$ & 19 & 1,653 & 0.009998638\\
+C & $7/3$ & --- & $139/1000$ & 15 & 52 & 0.138988625\\
+D & $1/3$ & $v\ge7/24$ & $7/1000$ & 2 & 48 & 0.006997764\\
+E & $7/3$ & $u\le3/10$ & $63/500$ & 5 & 12 & 0.124283275\\
+G & $4/3$ & $u\le7/24,\ v\ge3/10$ & $11/400$ & 1 & 137 & 0.027483909\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The last column reports the upward-rounded bounds in Long's
+\src{original/checked.log}{checked.log}. These bound relaxed optimization
+problems. They need not be attained by any family. Long uses six labels, skipping F.
+The only changed bound in this comparison is C. The other five
+alternative arguments aim for the original targets.
+
+\newpage
+\section{How the methods differ}
+Decompose a decreasing weight into its threshold ideals. For each ideal,
+let $x_j$ be the fraction of the cube occupied by generators in classes
+of size $j$ in Long's construction. Put $z_j=\sum_{k\le j}x_k$, so
+$0\le z_1\le z_2\le\cdots\le u$. Write $f(m)$ for the sum of the
+binary digit sums of $0,\ldots,m-1$. At $z=m/2^d$ put
+\[
+ \phi(z)=\frac{dm-2f(m)}{2^d},\quad D(z)=\phi(z)-2z,\quad r_j=2f(j)/j.
+\]
+For $\beta=\max(u,v)$ the boundary coefficient $c\in[0,1]$ must
+satisfy $cz\le\phi(z)$ for dyadic $0\le z\le 1-\beta$.
+Writing $S$ for the ideal's score, Proposition~6 of~\cite{long} gives
+\begin{align*}
+ S &\le \sum_{j\ge1} A_{\ell j}x_j
+       -\sum_{j\ge\ell}\frac{D(z_j)}{j(j+1)},\\
+ A_{\ell j}&=\frac{a+(1-c\tau_{\ell j})r_j}{j}-\frac{2}{\max(j,\ell)},
+ \qquad \tau_{\ell j}=\min(1,\max(0,2-j/\ell)).
+\end{align*}
+The Lean predicate $\boundcap(a,h,c,M)$ says that mass at most $h$ and the
+cut inequalities for $1\le\ell\le512$ imply $S\le M$ for the finite
+arrays specified in \src{Proofs/Analytical/Main/AuditCE.lean}{AuditCE.lean}.
+Coverage chooses such an $h\ge u$ and an admissible $c$.
+
+\smallhead{Certificate replay.}
+Long replaces $\phi$ by a piecewise linear lower bound and averages
+cuts with rational weights. A tree subdivides the ordered region for
+the $z_j$. On each leaf a prefix-maximum recursion on the knots bounds
+the objective. The replay verifies all 2,573 leaves in 512 generated
+Lean blocks, then combines 58 ranges. The external JSON audit checks
+the translation into Lean inputs.
+
+\smallhead{Alternative route.}
+The proof uses the digit-sum formula, affine lower bounds on $D$ and
+weighted combinations of cuts. Some rows admit direct inequalities.
+Others need a finite list of cases on ordered block averages. For example,
+a threshold on one average bounds every earlier average from above or
+every later average from below. Proceeding on the complementary side
+of each threshold gives a chain of cases, including a final remainder.
+
+For example, on a block $[s,t)$ of positive indices define
+\[
+  w_j=\frac{1/(j(j+1))}{1/s-1/t},\qquad
+  Y=\sum_{s\le j<t}w_j z_j,\qquad U=\sum_{s\le j<t}w_j D(z_j).
+\]
+The weights sum to one by telescoping. Thus an affine lower bound
+$D(z_j)\ge az_j+b$ valid throughout the block gives $U\ge aY+b$.
+Bounds for one block can therefore tighten the possible values of
+the neighbouring averages. In particular, when $t=2s$ the weights
+are $2s/(j(j+1))$, as used in row D.
+
+The alternative project still imports data and proves auxiliary facts
+about the original certificate. Its four exported proofs can be checked
+without generating the 512 replay blocks. The case counts below refer
+to the alternative arguments. A single such case can involve many
+integer comparisons, so these counts do not measure running time.
+
+\newpage
+\section{The six arguments}
+\smallhead{A and B.}
+For A the unit cut suffices up to $u=1/6$. Through $5/24$ one can take
+$h=5/24$, $c=3/5$ for $u>1/6$ and mix the cuts $1,2,4,8,16$ with
+respective weights $(292,151,193,248,116)/1000$. For B the early
+intervals end at $9/80,1/6,3/16,1/5,5/24$, with respective choices
+$c=0,27/71,3/5,8/13,2/3$. For both rows, when $u>5/24$, take
+\[
+ h=\max(u,1/4),\qquad c=2/3+\frac{128}{33}(h-1/4).
+\]
+The proof for A uses 20 blocks. Splitting at $h=9/32$ and at $1/16$
+for the fourth block average gives four regions with $25,24,32,30$
+indexed cases, respectively. B uses 31 blocks and 31 cases. Exact
+rational endpoint estimates and monotonicity finish each case.
+
+\smallhead{C.}
+The choice $c=2u/(1-u)$ allows a reduction to the first two masses
+and the total mass in the tail. Section~4 shows how to retain $5/36$
+before rounding to the common target. At $u=0$ the positive auxiliary
+endpoint required by coverage can be supplied by the early E estimate.
+
+\smallhead{D and G.}
+The following choices give the full range of each row. Here $h$ bounds
+the current shadow density, and $b$ is a lower bound for $\beta$.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Row & Condition & $h$ & $b$ & $c$\\
+\midrule
+D & $u\le 5/16$ & $5/16$ & $7/24$ & $15/17$\\
+D & $u>5/16$ & $1/3$ & $5/16$ & $10/11$\\
+G & All admissible $u,v$ & $7/24$ & $3/10$ & $101/112$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The boundary estimates read $dm-2f(m)\ge cm$ for
+$m\le(1-b)2^d$. For D the nine cuts $2^p$, $0\le p\le8$, give
+constraints on dyadic blocks. Four successive tightenings of the
+defect bounds rule out $S>7/1000$. G has one choice of $(h,c)$
+throughout, but the proof still uses 31 blocks and 18 threshold cases.
+
+\smallhead{E.}
+Through $u=3/13$ the unit cut suffices. On $(3/13,9/32]$ take
+$(h,c)=(9/32,13/20)$, and on $(9/32,3/10]$ take $(3/10,19/23)$.
+The argument controls the tail beyond the first six masses, keeps
+defect bounds at the first three partial sums and combines the first
+four cuts. The case split uses the thresholds $1/24,1/8,1/12$ for
+$z_1,z_2,z_3$, respectively.
+
+\smallhead{Reading the sources.}
+\src{Proofs/Analytical/Main/LongTargets.lean}{LongTargets.lean}
+assembles A, B, D and G.
+\src{Proofs/Analytical/Main/AuditCE.lean}{AuditCE.lean} provides C and E.
+The proof of D and the threshold arguments use
+\src{Proofs/Analytical/Trials/V3BatchCore.lean}{V3BatchCore.lean}.
+The 116 generated coefficient files supply a subset of the cases
+for A, B and G. The rest are proved in the trial modules.
+
+\newpage
+\section{A three-cut proof for row C}
+Put $x=x_1$, $y=x_2$, $R=\sum_{j\ge3}x_j$, $z=x+y$,
+$p=D(x)$, $q=D(z)$ and $\delta=1-2u/(1-u)$. Here $x+y+R\le u\le1/3$.
+For $a=7/3$ take cuts 1 and 2, then the sum of cuts $1,2,4$ with
+multipliers $7,5,6$. The resulting inequalities are
+\begin{align}
+ S&\le x/3+2y/3+7R/12-p/2-q/6,\label{first}\\
+ S&\le 4x/3+(1/6+\delta/2)y+7R/12-q/6,\label{second}\\
+ 18S&\le20x+(19/2+11\delta/2)y+(15/2+17\delta/4)R
+       -7p/2-2q.\label{third}
+\end{align}
+Indeed, for $j\ge3$ the first two coefficients are at most $7/12$,
+and $7A_{1j}+5A_{2j}+6A_{4j}\le 15/2+17\delta/4$. The reduction uses the digit-sum bounds in
+\src{Proofs/Analytical/Trials/V3Frozen.lean}{V3Frozen.lean} and its imports.
+All later defect terms have nonpositive contributions.
+
+For dyadic $t\in[0,1/3]$, $D(t)\ge0$. We use
+\[
+\begin{array}{ll}
+D(t)\ge t & (t\le 1/6),\\
+D(t)\ge 1/2-2t & (1/6\le t\le1/3),\\
+D(t)\ge 3t & (t\le1/24),\\
+D(t)\ge 1/8 & (1/24\le t\le1/6).
+\end{array}
+\]
+The first two follow from $\phi(t)\ge3t$ up to $1/6$ and
+$\phi(t)\ge1/2$ on $[1/6,5/6]$. The last two follow by applying
+these bounds at $4t$ and using $4D(t)=\phi(4t)$ for $t\le1/6$.
+Also $\delta\le3(1-3u)/2$ and $\delta y\le(1-3u)/2$.
+
+\smallhead{Case 1.} If $x\ge1/6$, then $x/3+p/2\ge1/12$
+by the second defect bound and $p\ge0$. Thus~\eqref{first} gives
+$S\le2u/3-1/12\le5/36$.
+
+\smallhead{Case 2.} If $1/24\le x\le1/6$, combine~\eqref{first}
+and~\eqref{second} in proportions $5:1$. This gives
+\[
+ S\le7u/12-x/12-5p/12+\delta y/12
+ \le 7u/12-1/288-5/96+(1-3u)/24\le5/36.
+\]
+
+\smallhead{Case 3.} If $x<1/24$ and $z\ge1/6$, use proportions
+$7:11$ instead. Since $p\ge3x$ and $2z/9+q/6\ge1/18$,
+\[
+ S\le7u/12-2z/9-q/6+11\delta y/36
+ \le7u/12-1/18+11(1-3u)/72\le5/36.
+\]
+
+\smallhead{Case 4.} If $x<1/24$ and $z<1/6$, use $p\ge3x$,
+$q\ge z$ and $11y/2+17R/4\le13/8$ in~\eqref{third}.
+Then $18S\le15u/2+39(1-3u)/16\le5/2$. This completes the bound.
+
+\newpage
+\section{What changes in the final sum?}
+For each ideal the preceding argument gives $S\le 5/36$. Integrating
+over the threshold parameter in $[0,1]$ gives the same bound on the
+weighted score, since each $W(X)$ is the length of the interval
+of thresholds for which $X$ is retained. The gain over the stated
+target is
+\[
+  \frac{139}{1000}-\frac5{36}=\frac1{9000}.
+\]
+The \src{original/inputs-audit.json}{input audit} gives the maximum
+for the original C relaxation as $2135907689/15367500000$.
+This too exceeds $5/36$. We make no claim of optimality.
+
+In Section~6 of~\cite{long}, for $n\ge9$ put $L=4/3$ and write
+\[
+  P(x,y,z)=\frac1L\left(\frac A2+\frac x4+\frac y8+
+                        \frac z{16}+\frac{L+1}{48}\right).
+\]
+Here letters denote the target bounds on page 1. Put $C'=5/36$.
+Only the fourth section uses C, so each affected branch saves
+$1/(16L\cdot9000)=1/192000$.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Sections two to four & Original sum & With $C'$\\
+\midrule
+$D,A,C$ & $5759/96000$ & $3839/64000$\\
+$B,A,E$ & $11509/192000$ & $11509/192000$\\
+$B,G,C$ & $5759/96000$ & $3839/64000$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two affected branches still dominate. This comparison concerns the
+section sum. The released density theorem retains the threshold
+$3/50$. A revised global theorem would have to account for every
+other step, including the small dimensions.
+
+\smallhead{Lean scope.}
+The first analytical export proves the six stated estimates together
+and the three consequences in
+\src{Proofs/Analytical/Main/LiteratureChecked.lean}{LiteratureChecked.lean}.
+The separate \src{replay/stronger_c/Solution.lean}{row C proof}
+checks the sharper coverage statement, its weighted form under the
+chosen-section hypotheses, and the rational calculation above.
+All three statements are given independently in
+\src{replay/stronger_c/Challenge.lean}{Challenge.lean}.
+The handwritten case split in Section~4 spells out the linear arithmetic
+in the Lean scalar lemma. Neither route resolves the general conjecture.
+
+\begin{thebibliography}{9}
+\bibitem{long} C. D. Long, \emph{Frankl's conjecture at cube density $3/50$},
+\href{https://hexagonmath.org/2612.08301v2}{Hexagon 2612.08301v2},
+26 December 2026, Sections 4--6 and 8.
+\href{https://hexagonmath.org/src/2612.08301v2}{Supplementary files}
+under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{thebibliography}
+\par\smallskip\noindent{\small AI-assisted formalization and exposition by
+Khmura Ivan. Original code under Apache-2.0. Text under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}
