@@ -1,0 +1,39 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j24: lean4lean took 1058\n[anonymous]:thmDecl Frankl.Literature.long_analytical_table_b_ninth_trial_compressed_score: lean4lean took 1046\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j28: lean4lean took 1094\n[anonymous]:thmDecl Frankl.Literature.long_analytical_table_g_trials_11_and_12_score_bounds: lean4lean took 1011\n[anonymous]:thmDecl Frankl.Literature.long_analytic_table_g_full_cap: lean4lean took 1095\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j25: lean4lean took 1109\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j23: lean4lean took 1029\n[anonymous]:thmDecl Frankl.Literature.long_analytical_table_b_seventeenth_trial_compressed_score: lean4lean took 1019\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j22: lean4lean took 1186\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j20: lean4lean took 1105\n[anonymous]:thmDecl Frankl.Literature.long_analytical_table_b_eleventh_trial_compressed_score: lean4lean took 1003\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j26: lean4lean took 1213\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j27: lean4lean took 1202\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j29: lean4lean took 1013\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j30: lean4lean took 1032\nchecked 13255 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 13258 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 13258 declarations (--verified)\n",
+      "stderr":
+      "con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: stats: phases: parse 0.6s (index 0.0s), check 11.7s\ncon-leche: stats: check pool: 11.714s wall, 16 workers, 13259 records, busy 186.133s (99.3%); tail 0.120s after the last start, 16 busy then, 0.646s worker-time in it (33.6%)\ncon-leche: stats: peak RSS 1.88 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

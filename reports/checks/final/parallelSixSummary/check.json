@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.Six.batch0000._proof_1_1: lean4lean took 12143\n[anonymous]:thmDecl LongReplay.Six.batch0480._proof_1_1: lean4lean took 9165\n[anonymous]:thmDecl LongReplay.Six.count._proof_1_1: lean4lean took 6969\n[anonymous]:thmDecl LongReplay.Six.batch0320._proof_1_1: lean4lean took 14184\n[anonymous]:thmDecl LongReplay.Six.batch1280._proof_1_1: lean4lean took 13632\n[anonymous]:thmDecl LongReplay.Six.batch1760._proof_1_1: lean4lean took 11076\n[anonymous]:thmDecl LongReplay.Six.batch1440._proof_1_1: lean4lean took 9109\n[anonymous]:thmDecl LongReplay.Six.batch1120._proof_1_1: lean4lean took 8007\n[anonymous]:thmDecl LongReplay.Six.batch1600._proof_1_1: lean4lean took 7609\n[anonymous]:thmDecl LongReplay.Six.batch2560._proof_1_1: lean4lean took 8706\n[anonymous]:thmDecl LongReplay.Six.batch0800._proof_1_1: lean4lean took 7773\n[anonymous]:thmDecl LongReplay.Six.batch0640._proof_1_1: lean4lean took 10658\n[anonymous]:thmDecl LongReplay.Six.batch0960._proof_1_1: lean4lean took 7954\n[anonymous]:thmDecl LongReplay.Six.batch1920._proof_1_1: lean4lean took 8989\n[anonymous]:thmDecl LongReplay.Six.batch2240._proof_1_1: lean4lean took 9474\n[anonymous]:thmDecl LongReplay.Six.batch0160._proof_1_1: lean4lean took 9473\n[anonymous]:thmDecl LongReplay.Six.batch2400._proof_1_1: lean4lean took 9833\n[anonymous]:thmDecl LongReplay.Six.batch2080._proof_1_1: lean4lean took 9344\nchecked 6654 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 6657 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 6657 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.4s (index 0.0s), check 27.0s\ncon-leche: stats: check pool: 27.086s wall, 16 workers, 6658 records, busy 338.445s (78.0%); tail 9.633s after the last start, 16 busy then, 59.254s worker-time in it (38.4%)\ncon-leche: stats: slowest checks: 23.276s theorem LongReplay.Six.batch2240._proof_1_1 (#6602); 22.817s theorem LongReplay.Six.batch2080._proof_1_1 (#6600); 21.517s theorem LongReplay.Six.batch1920._proof_1_1 (#6598); 21.247s theorem LongReplay.Six.batch1600._proof_1_1 (#6594); 21.047s theorem LongReplay.Six.batch1760._proof_1_1 (#6596)\ncon-leche: stats: peak RSS 5.70 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

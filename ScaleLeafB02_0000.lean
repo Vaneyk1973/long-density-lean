@@ -1,0 +1,47 @@
+import ScalePtsB02
+import DPProof
+import BlockB02_0000
+open Frankl.Literature.LongAudit
+namespace LongReplay
+open Scale
+def p_B02_0000 : Params := ⟨[(3, 1530612), (6, 354142), (8, 1765744), (16, 6349502)], 48, 1, 4, 15, 16, 2759510754000000000, 287449036875000000, [(264845217407220450, 0), (816747368207220450, 0), (551016703007220450, 35197835618345400), (675955988940362130, 21118701371007240), (481100731220247138, 14079134247338160), (469879131272320770, 12383330789629800), (428320923929497170, 9287498092222350), (448481303344464390, 13991095122854850), (354441242868002290, 11192876098283880), (327332447246847042, 9157807716777720), (301515648733673010, 7631506430648100), (308436053881805850, 6457428518240700), (280877469140940210, 5534938729920600), (279251342791042050, 4796946899264520), (274467109756681842, 4197328536856455), (285618524614703280, 10145260125000000)]⟩
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem ok_B02_0000 : p_B02_0000.Ok :=
+  ⟨by rfl, by decide, by decide, by decide, by decide, by decide, by decide +kernel⟩
+
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem mat_B02_0000 : (p_B02_0000).Matrix ptsB02 m_B02_0000 := by rfl
+
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem real_B02_0000 : Leaf (1/3) (4/15) (3/32) (1/100) 16 4 6 (joinGrid zsB02 96) m_B02_0000 := by
+  have hh := Params.leaf (h := (3/32)) leaf_B02_0000
+    (dp_sound _ _ _ _ _ _ _ (by decide) leaf_B02_0000)
+    ok_B02_0000 ptsB02_ok (by rfl) mat_B02_0000 (by rfl) (by rfl)
+  rw [show p_B02_0000.a = (1/3) by norm_num [Params.a,p_B02_0000],
+      show p_B02_0000.c = (4/15) by norm_num [Params.c,p_B02_0000],
+      show ((1:ℤ):ℝ) / ((100:ℤ):ℝ) = (1/100) by norm_num] at hh
+  exact hh
+def p_B02_0001 : Params := ⟨[(2, 793651), (4, 546869), (7, 8659480)], 28, 1, 4, 15, 16, 6397047657000000000, 833755923000000000, [(-132987782040463350, 0), (1146421749359536650, 84617054500428450), (729729925582768110, 42308527250214225), (934879251711164760, 42876851625808200), (440688862593075096, 28584567750538800), (381961947425598540, 20417548393242000), (275615969731862760, 114232993875000000), (591359413115671200, 88847884125000000), (530046386725856000, 71078307300000000), (599704916195024640, 58154978700000000), (650375683665926400, 48462482250000000), (771240521155104000, 41006715750000000), (790426761665587200, 35148613500000000), (870346620000000000, 30462131700000000), (881371010520000000, 26654365237500000), (932902783312500000, 23518557562500000)]⟩
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem ok_B02_0001 : p_B02_0001.Ok :=
+  ⟨by rfl, by decide, by decide, by decide, by decide, by decide, by decide +kernel⟩
+
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem mat_B02_0001 : (p_B02_0001).Matrix ptsB02 m_B02_0001 := by rfl
+
+set_option maxHeartbeats 6000000 in
+set_option maxRecDepth 8192 in
+theorem real_B02_0001 : Leaf (1/3) (4/15) (3/32) (1/100) 16 4 6 (joinGrid zsB02 96) m_B02_0001 := by
+  have hh := Params.leaf (h := (3/32)) leaf_B02_0001
+    (dp_sound _ _ _ _ _ _ _ (by decide) leaf_B02_0001)
+    ok_B02_0001 ptsB02_ok (by rfl) mat_B02_0001 (by rfl) (by rfl)
+  rw [show p_B02_0001.a = (1/3) by norm_num [Params.a,p_B02_0001],
+      show p_B02_0001.c = (4/15) by norm_num [Params.c,p_B02_0001],
+      show ((1:ℤ):ℝ) / ((100:ℤ):ℝ) = (1/100) by norm_num] at hh
+  exact hh
+end LongReplay

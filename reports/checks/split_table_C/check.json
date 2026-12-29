@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.ok_C06_0000._proof_1_1: lean4lean took 1079\n[anonymous]:thmDecl LongReplay.ok_C12_0000._proof_1_1: lean4lean took 1003\nchecked 10900 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 10903 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 10903 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.2s (index 0.0s), check 7.8s\ncon-leche: stats: check pool: 7.871s wall, 16 workers, 10904 records, busy 118.064s (93.7%); tail 0.766s after the last start, 16 busy then, 4.464s worker-time in it (36.3%)\ncon-leche: stats: peak RSS 0.94 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

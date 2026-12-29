@@ -1,0 +1,21 @@
+{
+ "tag": "Support",
+ "seconds": 211.1,
+ "names": [
+  "LongReplay.prefix_A01_0000",
+  "LongReplay.prefix_B14_0356",
+  "LongReplay.localScores_of_six",
+  "LongReplay.quantitative_of_six",
+  "LongReplay.padding_of_six",
+  "LongReplay.strictClauses_of_six",
+  "LongReplay.GridMax.atLeaf",
+  "LongReplay.GridMax.left",
+  "LongReplay.GridMax.right",
+  "LongReplay.GridMax.reduce",
+  "LongReplay.GridMax.ceiling_of_result",
+  "LongReplay.GridMax.a01_attained",
+  "LongReplay.GridMax.b14_attained"
+ ],
+ "hash": "bd6d8ef77456df9af383244efbd5e8b12ff606f83331fd5402bc90cf3860312c",
+ "report": "09b447e5b7a86272703ac049d92f1a87c6caf41dadce107062a63420ee912d86"
+}

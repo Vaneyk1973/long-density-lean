@@ -1,0 +1,16 @@
+{
+ "tag": "Tree",
+ "seconds": 58.62,
+ "names": [
+  "LongReplay.Tree.flatten",
+  "LongReplay.Tree.cover",
+  "LongReplay.edgeTable_spec",
+  "LongReplay.Tree.matchesRows_spec",
+  "LongReplay.Tree.atLeaf",
+  "LongReplay.Tree.atNode",
+  "LongReplay.profileNum_spec",
+  "LongReplay.profile_spec"
+ ],
+ "hash": "9806d17b37c8443c7efa161cc90e7a5f45dfd24a550c63040bd76abeb1bef501",
+ "report": "f4eef35759c092a0c2a9463d00d1f99304dd90f5086c4071ba16e5af2ed5fec3"
+}

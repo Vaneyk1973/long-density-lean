@@ -1,0 +1,13 @@
+{
+ "tag": "Joins",
+ "seconds": 192.94,
+ "names": [
+  "Frankl.Literature.LongAudit.joinMain_of_covered",
+  "Frankl.Literature.LongAudit.joinQuantitative_of_covered",
+  "Frankl.Literature.LongAudit.joinPadding_of_covered",
+  "Frankl.Literature.LongAudit.joinDensityChecks",
+  "Frankl.Literature.LongAudit.sampleB14_0356"
+ ],
+ "hash": "cc6f6e614457a4881bf993092d6d2d44ebd1b2d5e4cbb9b6c72144244d7f26d4",
+ "report": "8862e334ca6ecded285aa517ffd7073eacb07b18f639e6526566ae9c2bacde7c"
+}

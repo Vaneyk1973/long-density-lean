@@ -1,0 +1,49 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioD02._proof_1_1: lean4lean took 2340\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioD01._proof_1_1: lean4lean took 1970\n[anonymous]:thmDecl LongReplay.Scale.ptsD02_ok._proof_1_1: lean4lean took 1017\n[anonymous]:thmDecl LongReplay.ok_D02_0006._proof_1_1: lean4lean took 1616\n[anonymous]:thmDecl LongReplay.ok_D02_0002._proof_1_1: lean4lean took 2090\n[anonymous]:thmDecl LongReplay.ok_D02_0015._proof_1_1: lean4lean took 2139\n[anonymous]:thmDecl LongReplay.ok_D02_0010._proof_1_1: lean4lean took 2436\n[anonymous]:thmDecl LongReplay.ok_D02_0007._proof_1_1: lean4lean took 2590\n[anonymous]:thmDecl LongReplay.ok_D02_0003._proof_1_1: lean4lean took 2361\n[anonymous]:thmDecl LongReplay.ok_D02_0009._proof_1_1: lean4lean took 2426\n[anonymous]:thmDecl LongReplay.ok_D02_0000._proof_1_1: lean4lean took 2197\n[anonymous]:thmDecl LongReplay.ok_D02_0013._proof_1_1: lean4lean took 2125\n[anonymous]:thmDecl LongReplay.ok_D02_0005._proof_1_1: lean4lean took 1565\n[anonymous]:thmDecl LongReplay.ok_D02_0001._proof_1_1: lean4lean took 2372\n[anonymous]:thmDecl LongReplay.ok_D02_0011._proof_1_1: lean4lean took 1863\n[anonymous]:thmDecl LongReplay.ok_D02_0008._proof_1_1: lean4lean took 2307\n[anonymous]:thmDecl LongReplay.ok_D02_0004._proof_1_1: lean4lean took 2836\n[anonymous]:thmDecl LongReplay.ok_D02_0012._proof_1_1: lean4lean took 2190\n[anonymous]:thmDecl LongReplay.ok_D02_0016._proof_1_1: lean4lean took 1374\n[anonymous]:thmDecl LongReplay.ok_D02_0014._proof_1_1: lean4lean took 1790\n[anonymous]:thmDecl LongReplay.ok_D01_0004._proof_1_1: lean4lean took 1823\n[anonymous]:thmDecl LongReplay.ok_D01_0015._proof_1_1: lean4lean took 1938\n[anonymous]:thmDecl LongReplay.ok_D01_0007._proof_1_1: lean4lean took 2165\n[anonymous]:thmDecl LongReplay.ok_D01_0002._proof_1_1: lean4lean took 2201\n[anonymous]:thmDecl LongReplay.ok_D01_0018._proof_1_1: lean4lean took 1562\n[anonymous]:thmDecl LongReplay.ok_D01_0008._proof_1_1: lean4lean took 2100\n[anonymous]:thmDecl LongReplay.ok_D01_0022._proof_1_1: lean4lean took 2177\n[anonymous]:thmDecl LongReplay.ok_D01_0013._proof_1_1: lean4lean took 2441\n[anonymous]:thmDecl LongReplay.ok_D01_0024._proof_1_1: lean4lean took 1942\n[anonymous]:thmDecl LongReplay.ok_D01_0027._proof_1_1: lean4lean took 1827\n[anonymous]:thmDecl LongReplay.ok_D01_0001._proof_1_1: lean4lean took 1925\n[anonymous]:thmDecl LongReplay.ok_D01_0005._proof_1_1: lean4lean took 1701\n[anonymous]:thmDecl LongReplay.ok_D01_0017._proof_1_1: lean4lean took 2526\n[anonymous]:thmDecl LongReplay.ok_D01_0011._proof_1_1: lean4lean took 1239\n[anonymous]:thmDecl LongReplay.ok_D01_0019._proof_1_1: lean4lean took 2867\n[anonymous]:thmDecl LongReplay.ok_D01_0014._proof_1_1: lean4lean took 2601\n[anonymous]:thmDecl LongReplay.ok_D01_0012._proof_1_1: lean4lean took 2112\n[anonymous]:thmDecl LongReplay.ok_D01_0009._proof_1_1: lean4lean took 2246\n[anonymous]:thmDecl LongReplay.ok_D01_0016._proof_1_1: lean4lean took 2641\n[anonymous]:thmDecl LongReplay.ok_D01_0021._proof_1_1: lean4lean took 2543\n[anonymous]:thmDecl LongReplay.ok_D01_0020._proof_1_1: lean4lean took 1825\n[anonymous]:thmDecl LongReplay.ok_D01_0000._proof_1_1: lean4lean took 2501\n[anonymous]:thmDecl LongReplay.ok_D01_0003._proof_1_1: lean4lean took 1780\n[anonymous]:thmDecl LongReplay.ok_D01_0028._proof_1_1: lean4lean took 1462\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridD01._proof_1_1: lean4lean took 1083\n[anonymous]:thmDecl LongReplay.ok_D01_0023._proof_1_1: lean4lean took 1911\n[anonymous]:thmDecl LongReplay.ok_D01_0010._proof_1_1: lean4lean took 2291\n[anonymous]:thmDecl LongReplay.ok_D01_0026._proof_1_1: lean4lean took 1269\n[anonymous]:thmDecl LongReplay.ok_D01_0006._proof_1_1: lean4lean took 2389\n[anonymous]:thmDecl LongReplay.ok_D01_0025._proof_1_1: lean4lean took 2040\nchecked 10742 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 10745 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 10745 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.4s (index 0.0s), check 20.7s\ncon-leche: stats: check pool: 20.751s wall, 16 workers, 10746 records, busy 316.603s (95.3%); tail 1.565s after the last start, 16 busy then, 9.852s worker-time in it (39.3%)\ncon-leche: stats: peak RSS 1.86 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names": ["LongCertificateAudit.checked"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

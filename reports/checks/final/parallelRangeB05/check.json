@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.ok_B05_0010._proof_1_1: lean4lean took 2767\n[anonymous]:thmDecl LongReplay.ok_B05_0007._proof_1_1: lean4lean took 3110\n[anonymous]:thmDecl LongReplay.ok_B05_0001._proof_1_1: lean4lean took 1972\n[anonymous]:thmDecl LongReplay.ok_B05_0004._proof_1_1: lean4lean took 6460\n[anonymous]:thmDecl LongReplay.ok_B05_0002._proof_1_1: lean4lean took 3915\n[anonymous]:thmDecl LongReplay.mat_B05_0003: lean4lean took 1279\n[anonymous]:thmDecl LongReplay.ok_B05_0008._proof_1_1: lean4lean took 6461\n[anonymous]:thmDecl LongReplay.mat_B05_0008: lean4lean took 1192\n[anonymous]:thmDecl LongReplay.ok_B05_0000._proof_1_1: lean4lean took 6126\n[anonymous]:thmDecl LongReplay.ok_B05_0005._proof_1_1: lean4lean took 2693\n[anonymous]:thmDecl LongReplay.ok_B05_0003._proof_1_1: lean4lean took 5887\n[anonymous]:thmDecl LongReplay.mat_B05_0000: lean4lean took 1269\n[anonymous]:thmDecl LongReplay.Scale.ptsB05_ok._proof_1_1: lean4lean took 1105\n[anonymous]:thmDecl LongReplay.ok_B05_0006._proof_1_1: lean4lean took 7087\n[anonymous]:thmDecl LongReplay.ok_B05_0009._proof_1_1: lean4lean took 3590\nchecked 9643 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 9646 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 9646 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.9s (index 0.0s), check 6.6s\ncon-leche: stats: check pool: 6.615s wall, 16 workers, 9647 records, busy 80.360s (75.9%); tail 3.431s after the last start, 16 busy then, 29.551s worker-time in it (53.8%)\ncon-leche: stats: peak RSS 0.99 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

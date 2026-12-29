@@ -1,0 +1,14 @@
+{
+ "tag": "Coverage",
+ "seconds": 45.7,
+ "names": [
+  "Frankl.Literature.LongAudit.joinCovered_of_table",
+  "Frankl.Literature.LongAudit.joinSixCovered_of_tables",
+  "Frankl.Literature.LongAudit.joinRatio_of_check",
+  "Frankl.Literature.LongAudit.joinGrid_of_check",
+  "Frankl.Literature.LongAudit.joinLeafAt_of_check",
+  "Frankl.Literature.LongAudit.joinCap_of_tree"
+ ],
+ "hash": "a3c1d7d255c41a0d4d6c78500f3a92e5ac13191cfb51c33d3dbf11ce5c85db6e",
+ "report": "10f59bcac387f0370e0233006c43c9c753db540de70038bc11f7703caf414508"
+}

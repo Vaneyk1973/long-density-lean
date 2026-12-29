@@ -1,0 +1,23 @@
+{
+ "tag": "GridE",
+ "seconds": 98.87,
+ "names": [
+  "LongReplay.Scale.ptsE02_ok",
+  "LongReplay.Scale.ptsE01_ok",
+  "LongReplay.Scale.ptsE03_ok",
+  "LongReplay.Scale.ptsE04_ok",
+  "LongReplay.Scale.ptsE05_ok",
+  "Frankl.Literature.LongAudit.gridE01",
+  "Frankl.Literature.LongAudit.ratioE01",
+  "Frankl.Literature.LongAudit.gridE02",
+  "Frankl.Literature.LongAudit.ratioE02",
+  "Frankl.Literature.LongAudit.gridE03",
+  "Frankl.Literature.LongAudit.ratioE03",
+  "Frankl.Literature.LongAudit.gridE04",
+  "Frankl.Literature.LongAudit.ratioE04",
+  "Frankl.Literature.LongAudit.gridE05",
+  "Frankl.Literature.LongAudit.ratioE05"
+ ],
+ "hash": "18342d15563097958902fdf9b698c01d5ee756439bd965e4c3c62c658ac2aa26",
+ "report": "cb58761cc7377459aeba55c5f824d7e51ca628db3ed1ba60eeebad999f99d3d0"
+}

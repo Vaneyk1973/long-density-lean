@@ -1,0 +1,4 @@
+'Frankl.Literature.LongAudit.section8_sixCovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.Literature.LongAudit.section8_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.Literature.LongAudit.section8_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.Literature.LongAudit.section8_padding' depends on axioms: [propext, Classical.choice, Quot.sound]

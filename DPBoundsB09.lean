@@ -1,0 +1,51 @@
+import DPBounds
+import BlockB09_0000
+namespace LongReplay
+open Tree Frankl.Literature.LongAudit
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 16000000 in
+theorem bounds_B09 (a c h cap : ℝ) (q : ℕ) (g : ℕ → ℝ)
+    (leaf0 : Leaf a c h cap 24 q 27 g m_B09_0000)
+    (leaf1 : Leaf a c h cap 24 q 27 g m_B09_0001)
+    (leaf2 : Leaf a c h cap 24 q 27 g m_B09_0002)
+    (leaf3 : Leaf a c h cap 24 q 27 g m_B09_0003)
+    (leaf4 : Leaf a c h cap 24 q 27 g m_B09_0004)
+    (leaf5 : Leaf a c h cap 24 q 27 g m_B09_0005)
+    (leaf6 : Leaf a c h cap 24 q 27 g m_B09_0006)
+    (leaf7 : Leaf a c h cap 24 q 27 g m_B09_0007)
+    (leaf8 : Leaf a c h cap 24 q 27 g m_B09_0008)
+    (leaf9 : Leaf a c h cap 24 q 27 g m_B09_0009)
+    (leaf10 : Leaf a c h cap 24 q 27 g m_B09_0010)
+    (leaf11 : Leaf a c h cap 24 q 27 g m_B09_0011)
+    (leaf12 : Leaf a c h cap 24 q 27 g m_B09_0012)
+    (leaf13 : Leaf a c h cap 24 q 27 g m_B09_0013)
+    : ∃ t, Tree.All 24 27 (JoinLeafAt a c h cap 24 q 27 g) (fun _ => 0) (fun _ => 27) t :=
+  show Region a c h cap 24 q 27 g (fun _ => 0) (fun _ => 27) from
+  (atNode 1 3 (by decide) (by decide)
+    (atNode 3 3 (by decide) (by decide)
+      (atNode 4 3 (by decide) (by decide)
+        (atNode 7 5 (by decide) (by decide)
+          (atNode 8 5 (by decide) (by decide)
+            (atNode 9 5 (by decide) (by decide)
+              (atNode 10 4 (by decide) (by decide)
+                (atNode 11 4 (by decide) (by decide)
+                  (atNode 15 10 (by decide) (by decide)
+                    (atNode 16 9 (by decide) (by decide)
+                      (atNode 3 1 (by decide) (by decide)
+                        (atNode 17 9 (by decide) (by decide)
+                          (atNode 5 1 (by decide) (by decide)
+                            (atLeaf 0 leaf0 (by rfl) (by rfl))
+                            (atLeaf 1 leaf1 (by rfl) (by rfl)))
+                          (atLeaf 2 leaf2 (by rfl) (by rfl)))
+                        (atLeaf 3 leaf3 (by rfl) (by rfl)))
+                      (atLeaf 4 leaf4 (by rfl) (by rfl)))
+                    (atLeaf 5 leaf5 (by rfl) (by rfl)))
+                  (atLeaf 6 leaf6 (by rfl) (by rfl)))
+                (atLeaf 7 leaf7 (by rfl) (by rfl)))
+              (atLeaf 8 leaf8 (by rfl) (by rfl)))
+            (atLeaf 9 leaf9 (by rfl) (by rfl)))
+          (atLeaf 10 leaf10 (by rfl) (by rfl)))
+        (atLeaf 11 leaf11 (by rfl) (by rfl)))
+      (atLeaf 12 leaf12 (by rfl) (by rfl)))
+    (atLeaf 13 leaf13 (by rfl) (by rfl)))
+end LongReplay

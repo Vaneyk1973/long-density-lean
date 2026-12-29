@@ -1,0 +1,20 @@
+{
+ "tag": "SixSummary",
+ "seconds": 635.76,
+ "names": [
+  "LongReplay.Six.mem_tails",
+  "LongReplay.Six.count",
+  "LongReplay.Six.score_of_check",
+  "LongReplay.Six.merge",
+  "LongReplay.Six.distinct_count",
+  "LongReplay.Six.ratio_spec",
+  "LongReplay.Six.even_bound",
+  "LongReplay.Six.all_checked",
+  "LongReplay.Six.six_bit_numeric",
+  "LongReplay.Six.six_bit_even",
+  "LongReplay.Six.score_eq_sum",
+  "LongReplay.Six.six_bit_section"
+ ],
+ "hash": "248d42641d8000fbb4bd2c1c1a03e650fcd681745c73e23c6af298e3448b9180",
+ "report": "8d35573da462ce8278a1ae5e36d69377ae5769370e2247f6564c7175cfc2ccb7"
+}

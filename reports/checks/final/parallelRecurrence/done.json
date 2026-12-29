@@ -1,0 +1,16 @@
+{
+ "tag": "Recurrence",
+ "seconds": 66.42,
+ "names": [
+  "LongReplay.scan_bounds",
+  "LongReplay.dp_sound",
+  "LongReplay.scan_le",
+  "LongReplay.prefix_exact",
+  "LongReplay.dp_exact",
+  "LongReplay.prefix_attained",
+  "LongReplay.real_optimum",
+  "LongReplay.analytic_optimum"
+ ],
+ "hash": "006fa5204b2e0b1467ad3d66e7b0a96957163e882859a852fa170a02a14b3ab5",
+ "report": "59a4323c9a740abe1012c69b44424f5a4dce5b3a1cecaa29e670285135dedb77"
+}

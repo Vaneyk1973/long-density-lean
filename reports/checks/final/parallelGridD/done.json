@@ -1,0 +1,14 @@
+{
+ "tag": "GridD",
+ "seconds": 100.41,
+ "names": [
+  "LongReplay.Scale.ptsD02_ok",
+  "LongReplay.Scale.ptsD01_ok",
+  "Frankl.Literature.LongAudit.gridD01",
+  "Frankl.Literature.LongAudit.ratioD01",
+  "Frankl.Literature.LongAudit.gridD02",
+  "Frankl.Literature.LongAudit.ratioD02"
+ ],
+ "hash": "c7e1c20fd0d600e75721f48ad1477806a5848dfa79c9a52a35536a96350f0871",
+ "report": "d2f9b41a7902967d029f099dbbd79fbf7adc544e07f8ac0a549f45a63bcfb206"
+}

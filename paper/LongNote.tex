@@ -1,0 +1,43 @@
+\input{style}
+\geometry{textheight=249mm,textwidth=158mm}
+\hypersetup{pdftitle={A Lean Verification of Long's Cube-Density Theorem}}
+\title{A Lean Verification of Long's Cube-Density Theorem}
+\author{\authorname}
+\date{29 December 2026}
+\begin{document}
+\begin{abstract}
+We formalized Christopher D. Long's criterion~\cite{ref1} in Lean 4.37.1. We first used analytical estimates, then replayed all 2,573 leaves of his certificate.
+\end{abstract}
+\maketitle
+
+
+\section{The density criterion}
+Let~$\F$ be a finite union-closed family of finite sets with nonempty union~$I$ and~$n=|I|$. If
+\begin{equation*} 50\,|\F\cup\{\varnothing\}|\ge 3\cdot 2^n\,, \end{equation*}
+then some point belongs to strictly more than half the members of~$\F$, unless~$\F$ consists of all unions of blocks of a partition of~$I$. In that case every point occurs in exactly half the members. We adjoin the empty set only for the density test and count frequencies in the original family.
+
+For the weighted version, let~$V$ be positive on~$\F$, with~$V(A)\le V(B)$ whenever~$A\subseteq B$ and~$V(I)=1$. If~$\sum_{A\in\F}V(A)\ge (3/50)2^n$, some point carries more than half the total weight, except for a partition family with constant weights.
+
+\section{Two proofs of the numerical bounds}
+\noindent\textit{Analytical route.}\enspace We verified results 1--8 using analytical bounds for parts of A and B, bit sums for D and a uniform bound for G. On 27 December 2026 the comparator matched four declarations to their specifications.
+\smallhead{Long's computation.} Lean checks the integer computations, lifts their bounds to the real inequalities and combines 58 ranges into six coverage statements. The proof then applies their conjunction to the main theorem, the quantitative margin and the padding bound.
+\par\smallskip
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Table & A & B & C & D & E & G & Total \\
+\midrule
+Leaves & 671 & 1,653 & 52 & 48 & 12 & 137 & \textbf{2,573} \\
+\bottomrule
+\end{tabular*}
+\end{center}\smallskip
+\noindent By 29 December all six checkers had accepted 512 proof blocks, 99 other groups and both final exports. The comparator matched the six-table conjunction and three consequences to their specifications. Only propositional extensionality, classical choice and quotient soundness were allowed.
+
+\smallhead{Scope.} An external script matched the JSON certificate to the Lean inputs. Lean verifies the deductions from those inputs. The parser, data search and transcription of statements remain outside the proof. The general conjecture remains open here.
+
+\par\smallskip\noindent{\small AI-assisted work by Khmura Ivan. Code under Apache-2.0. Note under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.\par}
+
+\begin{thebibliography}{9}
+\bibitem{ref1} C. D. Long. \emph{Frankl's conjecture at cube density 3/50}. \href{https://hexagonmath.org/2612.08301v2}{Hexagon 2612.08301v2}, 26 December 2026. \href{https://hexagonmath.org/src/2612.08301v2}{Supplementary data} and preprint under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,20 @@
+import DPSixBatch0000
+import DPSixBatch0160
+import DPSixBatch0320
+import DPSixBatch0480
+import DPSixBatch0640
+import DPSixBatch0800
+import DPSixBatch0960
+import DPSixBatch1120
+import DPSixBatch1280
+import DPSixBatch1440
+import DPSixBatch1600
+import DPSixBatch1760
+import DPSixBatch1920
+import DPSixBatch2080
+import DPSixBatch2240
+import DPSixBatch2400
+import DPSixBatch2560
+namespace LongReplay.Six
+theorem all_checked : tails.all check = true := done count (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (merge (show (tails.take 0).all check = true from rfl) batch0000) batch0160) batch0320) batch0480) batch0640) batch0800) batch0960) batch1120) batch1280) batch1440) batch1600) batch1760) batch1920) batch2080) batch2240) batch2400) batch2560)
+end LongReplay.Six

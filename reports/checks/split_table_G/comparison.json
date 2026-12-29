@@ -1,0 +1,49 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.ok_G01_0073._proof_1_1: lean4lean took 1010\n[anonymous]:thmDecl LongReplay.ok_G01_0033._proof_1_1: lean4lean took 1071\n[anonymous]:thmDecl LongReplay.ok_G01_0028._proof_1_1: lean4lean took 1069\n[anonymous]:thmDecl LongReplay.ok_G01_0026._proof_1_1: lean4lean took 1108\n[anonymous]:thmDecl LongReplay.ok_G01_0024._proof_1_1: lean4lean took 1046\n[anonymous]:thmDecl LongReplay.ok_G01_0065._proof_1_1: lean4lean took 1114\n[anonymous]:thmDecl LongReplay.ok_G01_0072._proof_1_1: lean4lean took 1067\n[anonymous]:thmDecl LongReplay.ok_G01_0027._proof_1_1: lean4lean took 1052\n[anonymous]:thmDecl LongReplay.ok_G01_0005._proof_1_1: lean4lean took 1063\n[anonymous]:thmDecl LongReplay.ok_G01_0031._proof_1_1: lean4lean took 1061\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioG01._proof_1_1: lean4lean took 1205\nchecked 11352 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 11355 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 11355 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.6s (index 0.0s), check 21.4s\ncon-leche: stats: check pool: 21.446s wall, 16 workers, 11356 records, busy 337.847s (98.4%); tail 0.551s after the last start, 16 busy then, 3.553s worker-time in it (40.2%)\ncon-leche: stats: peak RSS 1.49 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names": ["LongCertificateAudit.checked"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

@@ -1,0 +1,86 @@
+{
+  "updated": 1798539478.2463436,
+  "lean": "4.37.1",
+  "compiled": 966,
+  "planned": 966,
+  "input_audit": "matched",
+  "scaled_leaves": 2573,
+  "inventory_match": true,
+  "range_count": 58,
+  "compiled_tables": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "G"
+  ],
+  "six_covered": "Frankl.Literature.LongAudit.section8_sixCovered",
+  "matrix_checks": {
+    "state": "accepted",
+    "started": 1798456166.4193387,
+    "blocks": 512,
+    "leaves": 2573,
+    "failed": {},
+    "per_table": {
+      "A": 671,
+      "D": 48,
+      "B": 1653,
+      "G": 137,
+      "E": 12,
+      "C": 52
+    },
+    "updated": 1798459034.152864
+  },
+  "paranoid": {
+    "C": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "D": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "E": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "G": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "dp_exact": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "six_exact": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    },
+    "long_results": {
+      "proof": "6/6",
+      "comparison": "6/6"
+    }
+  },
+  "issues": [],
+  "parallel": {
+    "updated": 1798539398.74676,
+    "slots": 16,
+    "peak": 16,
+    "pending": 0,
+    "jobs": [],
+    "primary": {
+      "six_exact.check": "6/6",
+      "six_exact.compare": "6/6",
+      "long_results.check": "6/6",
+      "long_results.compare": "6/6"
+    },
+    "failed": {},
+    "seconds_per_check": 172800,
+    "completed": 99,
+    "total": 99
+  },
+  "finished": true,
+  "audit_state": "checks_finished",
+  "whole_export_accepted": true
+}

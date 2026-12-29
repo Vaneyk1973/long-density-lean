@@ -1,0 +1,16 @@
+{
+ "challenge_module": "Challenge",
+ "solution_module": "LiteratureChecked",
+ "theorem_names": [
+  "Frankl.Literature.V3.discharge_seven",
+  "Frankl.Literature.V3.discharge_main",
+  "Frankl.Literature.V3.discharge_margin",
+  "Frankl.Literature.V3.discharge_padding"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

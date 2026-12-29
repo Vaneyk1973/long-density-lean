@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.ok_A08_0064._proof_1_1: lean4lean took 1974\n[anonymous]:thmDecl LongReplay.ok_A08_0029._proof_1_1: lean4lean took 2000\n[anonymous]:thmDecl LongReplay.ok_A08_0028._proof_1_1: lean4lean took 2144\n[anonymous]:thmDecl LongReplay.ok_A08_0027._proof_1_1: lean4lean took 1892\n[anonymous]:thmDecl LongReplay.ok_A08_0015._proof_1_1: lean4lean took 2622\n[anonymous]:thmDecl LongReplay.ok_A08_0055._proof_1_1: lean4lean took 1858\n[anonymous]:thmDecl LongReplay.ok_A08_0047._proof_1_1: lean4lean took 2175\n[anonymous]:thmDecl LongReplay.ok_A08_0051._proof_1_1: lean4lean took 2125\n[anonymous]:thmDecl LongReplay.ok_A08_0005._proof_1_1: lean4lean took 2051\n[anonymous]:thmDecl LongReplay.ok_A08_0010._proof_1_1: lean4lean took 2884\n[anonymous]:thmDecl LongReplay.ok_A08_0009._proof_1_1: lean4lean took 2453\n[anonymous]:thmDecl LongReplay.ok_A08_0001._proof_1_1: lean4lean took 4265\n[anonymous]:thmDecl LongReplay.ok_A08_0037._proof_1_1: lean4lean took 3902\n[anonymous]:thmDecl LongReplay.ok_A08_0034._proof_1_1: lean4lean took 1883\n[anonymous]:thmDecl LongReplay.ok_A08_0036._proof_1_1: lean4lean took 5944\n[anonymous]:thmDecl LongReplay.ok_A08_0050._proof_1_1: lean4lean took 1644\n[anonymous]:thmDecl LongReplay.ok_A08_0056._proof_1_1: lean4lean took 1841\n[anonymous]:thmDecl LongReplay.ok_A08_0057._proof_1_1: lean4lean took 1210\n[anonymous]:thmDecl LongReplay.ok_A08_0008._proof_1_1: lean4lean took 1763\n[anonymous]:thmDecl LongReplay.ok_A08_0044._proof_1_1: lean4lean took 1948\n[anonymous]:thmDecl LongReplay.ok_A08_0026._proof_1_1: lean4lean took 1512\n[anonymous]:thmDecl LongReplay.ok_A08_0021._proof_1_1: lean4lean took 1957\n[anonymous]:thmDecl LongReplay.ok_A08_0017._proof_1_1: lean4lean took 1864\n[anonymous]:thmDecl LongReplay.ok_A08_0002._proof_1_1: lean4lean took 1684\n[anonymous]:thmDecl LongReplay.ok_A08_0054._proof_1_1: lean4lean took 1632\n[anonymous]:thmDecl LongReplay.ok_A08_0000._proof_1_1: lean4lean took 1848\n[anonymous]:thmDecl LongReplay.ok_A08_0019._proof_1_1: lean4lean took 2733\n[anonymous]:thmDecl LongReplay.ok_A08_0040._proof_1_1: lean4lean took 1870\n[anonymous]:thmDecl LongReplay.ok_A08_0058._proof_1_1: lean4lean took 1258\n[anonymous]:thmDecl LongReplay.ok_A08_0053._proof_1_1: lean4lean took 2232\n[anonymous]:thmDecl LongReplay.ok_A08_0046._proof_1_1: lean4lean took 1754\n[anonymous]:thmDecl LongReplay.ok_A08_0052._proof_1_1: lean4lean took 2439\n[anonymous]:thmDecl LongReplay.ok_A08_0003._proof_1_1: lean4lean took 3552\n[anonymous]:thmDecl LongReplay.ok_A08_0065._proof_1_1: lean4lean took 1587\n[anonymous]:thmDecl LongReplay.ok_A08_0030._proof_1_1: lean4lean took 2101\n[anonymous]:thmDecl LongReplay.mat_A08_0051: lean4lean took 1096\n[anonymous]:thmDecl LongReplay.ok_A08_0061._proof_1_1: lean4lean took 3820\n[anonymous]:thmDecl LongReplay.ok_A08_0049._proof_1_1: lean4lean took 4201\n[anonymous]:thmDecl LongReplay.ok_A08_0013._proof_1_1: lean4lean took 1708\n[anonymous]:thmDecl LongReplay.mat_A08_0007: lean4lean took 1298\n[anonymous]:thmDecl LongReplay.ok_A08_0039._proof_1_1: lean4lean took 3989\n[anonymous]:thmDecl LongReplay.ok_A08_0031._proof_1_1: lean4lean took 3279\n[anonymous]:thmDecl LongReplay.ok_A08_0011._proof_1_1: lean4lean took 2284\n[anonymous]:thmDecl LongReplay.ok_A08_0043._proof_1_1: lean4lean took 2703\n[anonymous]:thmDecl LongReplay.ok_A08_0024._proof_1_1: lean4lean took 2753\n[anonymous]:thmDecl LongReplay.ok_A08_0020._proof_1_1: lean4lean took 2229\n[anonymous]:thmDecl LongReplay.ok_A08_0062._proof_1_1: lean4lean took 2582\n[anonymous]:thmDecl LongReplay.ok_A08_0006._proof_1_1: lean4lean took 4500\n[anonymous]:thmDecl LongReplay.leaf_A08_0001: lean4lean took 1304\n[anonymous]:thmDecl LongReplay.mat_A08_0002: lean4lean took 1044\n[anonymous]:thmDecl LongReplay.ok_A08_0042._proof_1_1: lean4lean took 2548\n[anonymous]:thmDecl LongReplay.ok_A08_0063._proof_1_1: lean4lean took 2417\n[anonymous]:thmDecl LongReplay.ok_A08_0018._proof_1_1: lean4lean took 4275\n[anonymous]:thmDecl LongReplay.ok_A08_0048._proof_1_1: lean4lean took 3639\n[anonymous]:thmDecl LongReplay.ok_A08_0023._proof_1_1: lean4lean took 2264\n[anonymous]:thmDecl LongReplay.ok_A08_0060._proof_1_1: lean4lean took 2562\n[anonymous]:thmDecl LongReplay.ok_A08_0059._proof_1_1: lean4lean took 2471\n[anonymous]:thmDecl LongReplay.ok_A08_0038._proof_1_1: lean4lean took 2941\n[anonymous]:thmDecl LongReplay.ok_A08_0041._proof_1_1: lean4lean took 1533\n[anonymous]:thmDecl LongReplay.ok_A08_0012._proof_1_1: lean4lean took 2014\n[anonymous]:thmDecl LongReplay.ok_A08_0045._proof_1_1: lean4lean took 5837\n[anonymous]:thmDecl LongReplay.ok_A08_0033._proof_1_1: lean4lean took 3459\n[anonymous]:thmDecl LongReplay.ok_A08_0032._proof_1_1: lean4lean took 2429\n[anonymous]:thmDecl LongReplay.ok_A08_0025._proof_1_1: lean4lean took 2202\n[anonymous]:thmDecl LongReplay.ok_A08_0004._proof_1_1: lean4lean took 1708\n[anonymous]:thmDecl LongReplay.ok_A08_0014._proof_1_1: lean4lean took 1769\n[anonymous]:thmDecl LongReplay.ok_A08_0035._proof_1_1: lean4lean took 2471\n[anonymous]:thmDecl LongReplay.ok_A08_0022._proof_1_1: lean4lean took 2419\n[anonymous]:thmDecl LongReplay.ok_A08_0007._proof_1_1: lean4lean took 2002\n[anonymous]:thmDecl LongReplay.ok_A08_0016._proof_1_1: lean4lean took 2443\nchecked 10028 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 10031 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 10031 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 1.1s (index 0.0s), check 27.7s\ncon-leche: stats: check pool: 27.705s wall, 16 workers, 10032 records, busy 393.259s (88.7%); tail 4.195s after the last start, 16 busy then, 17.231s worker-time in it (25.6%)\ncon-leche: stats: peak RSS 1.16 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

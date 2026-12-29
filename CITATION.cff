@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this formalization as below and acknowledge the original research cited in the README."
+type: software
+title: "A Lean Verification of Long's Cube-Density Theorem"
+authors:
+  - family-names: "Khmura"
+    given-names: "Ivan"
+version: "1.0.0"
+repository-code: "https://github.com/Vaneyk1973/long-density-lean"
+date-released: 2026-12-29

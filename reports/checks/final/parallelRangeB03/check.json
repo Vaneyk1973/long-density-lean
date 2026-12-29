@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl LongReplay.ok_B03_0007._proof_1_1: lean4lean took 5216\n[anonymous]:thmDecl LongReplay.ok_B03_0005._proof_1_1: lean4lean took 6323\n[anonymous]:thmDecl LongReplay.ok_B03_0004._proof_1_1: lean4lean took 3856\n[anonymous]:thmDecl LongReplay.ok_B03_0000._proof_1_1: lean4lean took 2692\n[anonymous]:thmDecl LongReplay.ok_B03_0008._proof_1_1: lean4lean took 7865\n[anonymous]:thmDecl LongReplay.mat_B03_0007: lean4lean took 1145\n[anonymous]:thmDecl LongReplay.mat_B03_0000: lean4lean took 1134\n[anonymous]:thmDecl LongReplay.ok_B03_0001._proof_1_1: lean4lean took 5381\n[anonymous]:thmDecl LongReplay.ok_B03_0009._proof_1_1: lean4lean took 3214\n[anonymous]:thmDecl LongReplay.ok_B03_0003._proof_1_1: lean4lean took 6575\n[anonymous]:thmDecl LongReplay.mat_B03_0009: lean4lean took 1196\n[anonymous]:thmDecl LongReplay.leaf_B03_0009: lean4lean took 1011\n[anonymous]:thmDecl LongReplay.ok_B03_0002._proof_1_1: lean4lean took 4842\n[anonymous]:thmDecl LongReplay.mat_B03_0003: lean4lean took 1035\n[anonymous]:thmDecl LongReplay.ok_B03_0006._proof_1_1: lean4lean took 2664\nchecked 9636 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 9639 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 9639 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.6s (index 0.0s), check 5.8s\ncon-leche: stats: check pool: 5.815s wall, 16 workers, 9640 records, busy 66.036s (70.9%); tail 3.226s after the last start, 16 busy then, 24.783s worker-time in it (48.0%)\ncon-leche: stats: peak RSS 0.79 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

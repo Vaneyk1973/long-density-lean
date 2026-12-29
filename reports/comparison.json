@@ -1,0 +1,54 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j24: lean4lean took 1020\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j28: lean4lean took 1054\n[anonymous]:thmDecl Frankl.Literature.long_analytical_table_g_trials_5_and_6_score_bounds: lean4lean took 1018\n[anonymous]:thmDecl Frankl.Literature.long_analytic_table_g_full_cap: lean4lean took 1077\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j25: lean4lean took 1058\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j23: lean4lean took 1003\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j22: lean4lean took 1022\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j20: lean4lean took 1086\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j26: lean4lean took 1202\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j27: lean4lean took 1175\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j29: lean4lean took 1001\n[anonymous]:thmDecl Frankl.Literature.long_auto_b_r0_j30: lean4lean took 1018\nchecked 13255 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 13258 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 13258 declarations (--verified)\n",
+      "stderr":
+      "con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: stats: phases: parse 0.6s (index 0.0s), check 12.9s\ncon-leche: stats: check pool: 12.918s wall, 16 workers, 13259 records, busy 204.190s (98.7%); tail 0.213s after the last start, 16 busy then, 0.944s worker-time in it (27.6%)\ncon-leche: stats: peak RSS 1.85 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names":
+   ["Frankl.Literature.V3.discharge_seven",
+    "Frankl.Literature.V3.discharge_main",
+    "Frankl.Literature.V3.discharge_margin",
+    "Frankl.Literature.V3.discharge_padding"],
+   "solution_module": "LiteratureChecked",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

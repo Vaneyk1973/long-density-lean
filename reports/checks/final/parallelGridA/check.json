@@ -1,0 +1,38 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA09._proof_1_1: lean4lean took 4107\n[anonymous]:thmDecl LongReplay.Scale.ptsA12_ok._proof_1_1: lean4lean took 1574\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA08._proof_1_1: lean4lean took 3519\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA14._proof_1_1: lean4lean took 1039\n[anonymous]:thmDecl LongReplay.Scale.ptsA06_ok._proof_1_1: lean4lean took 1592\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA12._proof_1_1: lean4lean took 1099\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA15._proof_1_1: lean4lean took 1338\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA11._proof_1_1: lean4lean took 5896\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA13._proof_1_1: lean4lean took 1479\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA05._proof_1_1: lean4lean took 5639\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA16._proof_1_1: lean4lean took 9956\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA02._proof_1_1: lean4lean took 1376\n[anonymous]:thmDecl LongReplay.Scale.ptsA16_ok._proof_1_1: lean4lean took 2637\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA04._proof_1_1: lean4lean took 1489\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA10._proof_1_1: lean4lean took 4072\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA06._proof_1_1: lean4lean took 2753\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA07._proof_1_1: lean4lean took 4299\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA11._proof_1_1: lean4lean took 1511\n[anonymous]:thmDecl LongReplay.Scale.ptsA13_ok._proof_1_1: lean4lean took 1488\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA15._proof_1_1: lean4lean took 3550\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA12._proof_1_1: lean4lean took 3444\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA06._proof_1_1: lean4lean took 9255\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA13._proof_1_1: lean4lean took 3591\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA05._proof_1_1: lean4lean took 1313\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA09._proof_1_1: lean4lean took 1199\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA03._proof_1_1: lean4lean took 1770\n[anonymous]:thmDecl Frankl.Literature.LongAudit.gridA16._proof_1_1: lean4lean took 7058\n[anonymous]:thmDecl Frankl.Literature.LongAudit.ratioA14._proof_1_1: lean4lean took 4811\nchecked 7296 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 7299 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 7299 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.5s (index 0.0s), check 16.3s\ncon-leche: stats: check pool: 16.334s wall, 16 workers, 7300 records, busy 176.250s (67.4%); tail 8.120s after the last start, 16 busy then, 44.880s worker-time in it (34.5%)\ncon-leche: stats: slowest checks: 12.403s theorem Frankl.Literature.LongAudit.ratioA06._proof_1_1 (#7253)\ncon-leche: stats: peak RSS 1.92 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}
