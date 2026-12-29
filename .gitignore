@@ -9,4 +9,4 @@ paper/*.aux
 paper/*.out
 paper/*.log
 paper/*.synctex.gz
-/Block*.lean
+/Proofs/Generated/Block*.lean

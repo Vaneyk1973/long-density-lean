@@ -15,9 +15,24 @@ then some point lies in strictly more than half of F, except when F consists of 
 ## What to inspect
 
 1. [Leaf inventory](original/leaves.csv) and [input audit](original/inputs-audit.json). The six tables A, B, C, D, E and G contain 2,573 leaves across 58 ranges. The external input check covers 6,458,598 matrix cells.
-2. [Integer proof](DPProof.lean) and [first comparison](replay/dp_exact/Challenge.lean). The generator translates the certificate into 512 Lean source blocks, omitted from the archive to save space. Every block has a recorded SHA-256 digest.
-3. [JoinFinal.lean](JoinFinal.lean) combines the six tables in `Frankl.Literature.LongAudit.section8_sixCovered`. The [second comparison](replay/six_exact/Solution.lean) checks this conjunction.
-4. [LongEnd.lean](LongEnd.lean) derives the main consequences under that conjunction. The [final comparison](replay/long_results/Solution.lean) supplies the proof of the conjunction to `longMain`, `longMargin` and `longPadding` in `Frankl.Literature`.
+2. [Integer proof](Proofs/DynamicProgramming/DPProof.lean) and [first comparison](replay/dp_exact/Challenge.lean). The generator translates the certificate into 512 Lean source blocks, omitted from the archive to save space. Every block has a recorded SHA-256 digest.
+3. [JoinFinal.lean](Proofs/Results/JoinFinal.lean) combines the six tables in `Frankl.Literature.LongAudit.section8_sixCovered`. The [second comparison](replay/six_exact/Solution.lean) checks this conjunction.
+4. [LongEnd.lean](Proofs/Results/LongEnd.lean) derives the main consequences under that conjunction. The [final comparison](replay/long_results/Solution.lean) supplies the proof of the conjunction to `longMain`, `longMargin` and `longPadding` in `Frankl.Literature`.
+
+## Source map
+
+| Directory | Contents |
+| --- | --- |
+| [Results](Proofs/Results) | Six-table conjunction, its dependency check and the final theorems |
+| [Foundations](Proofs/Foundations) | Union-closed families, preliminary results and certificate definitions |
+| [Dynamic programming](Proofs/DynamicProgramming) | Integer bounds, optimality and rounding |
+| [Six bits](Proofs/SixBits) | Proof for the first six coordinates |
+| [Scaling](Proofs/Scaling) | Passage from integer certificates to real inequalities |
+| [Tables](Proofs/Tables) | Table-specific proofs for [A](Proofs/Tables/A), [B](Proofs/Tables/B), [C](Proofs/Tables/C), [D](Proofs/Tables/D), [E](Proofs/Tables/E) and [G](Proofs/Tables/G) |
+| [Coverage](Proofs/Coverage) | Rules combining ranges and checking coverage |
+| `Proofs/Generated/` | Created locally by [the generator](generate_blocks.py) for the 512 integer proof blocks |
+
+Each source directory has its own Lake library. Module names, imports and proof files are unchanged from [v1.0.0](https://github.com/Vaneyk1973/long-density-lean/releases/tag/v1.0.0). The `LongCertificate` target builds all of them. Use a fresh checkout when switching from the flat layout to avoid keeping old generated blocks at the project root.
 
 ## Reproduction
 

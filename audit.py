@@ -84,10 +84,15 @@ def verify():
     require(audit['inventory'] == digest(base / 'inventory.json'), 'inventory digest')
     require(len(inv['batches']) == 512 and len(inv['rows']) == audit['rows'] == 58, 'inventory size')
     require(digest(base/'certificate.json') == INPUT and digest(base/'check.py') == inv['checker'], 'input files')
+    proofs = ROOT / 'Proofs'
+    modules = {}
+    for path in proofs.rglob('*.lean'):
+        require(path.stem not in modules, f'Duplicate module {path.stem}')
+        modules[path.stem] = path
     compiled = read(ROOT / 'replay/compiled-sources.json')
     require(len(compiled)==966, 'compiled count')
     for name,value in compiled.items():
-        require(digest(ROOT/(name+'.lean'))==value, name)
+        require(name in modules and digest(modules[name]) == value, name)
     for tag in ['dp_exact','six_exact','long_results']:
         for f in ['Challenge.lean','Solution.lean','config.json']:
             require(digest(ROOT/'replay'/tag/f)==digest(final/tag/f),tag)
@@ -97,7 +102,7 @@ def verify():
         block = read(folder / 'report.json')
         require(batch['keys'] == block['keys'] and batch['sha'] == block['source']
                 and digest(folder / 'check.json') == block['check'], folder)
-        generated = ROOT / (batch['module']+'.lean')
+        generated = proofs / 'Generated' / (batch['module'] + '.lean')
         if generated.exists():require(digest(generated)==batch['sha'],generated)
         ids.extend(block['keys'])
     require(len(set(ids)) == len(ids) == summary['scaled_leaves'] == audit['leaves'] == 2573, 'leaf count')
