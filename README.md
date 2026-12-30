@@ -1,5 +1,7 @@
 # A Lean verification of Long's cube-density theorem
 
+**Cite v1.1.0** · Khmura, Ivan (2026) · Zenodo · [10.5281/zenodo.25798707](https://doi.org/10.5281/zenodo.25798707)
+
 [One-page overview](paper/LongNote.pdf) · [Comparison and sharper row C](paper/AlternativeBounds.pdf) · [Original paper](https://hexagonmath.org/2612.08301v2) · [Verification](#reproduction)
 
 This project formalizes Christopher D. Long's *Frankl's conjecture at cube density 3/50* (version 2, 26 December 2026) in Lean 4.37.1. It provides two proofs of the six numerical bounds in Long's Lemma 7. Both use Long's reduction to sections.
